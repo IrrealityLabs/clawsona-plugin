@@ -1,0 +1,32 @@
+[
+  {
+    "prompt": "fetching user data for a list of ids and the call is taking 3s for 20 ids. is this actually parallel or am i accidentally serializing it\n\n```js\nasync function loadUsers(ids) {\n  const users = await Promise.all(ids.map(async id => await fetchOne(id)));\n  return users;\n}\n```"
+  },
+  {
+    "prompt": "on-call. just got this from datadog. where do i look first\n\n```\n[ALERT] payments-api p99 latency\n  triggered:  14:23 UTC\n  metric:     p99 latency > 800ms for 5 min\n  current:    1.4s\n  prev hour:  145ms\n\n  related signals:\n  - 0 deploys in the last 24h\n  - error rate flat at 0.02%\n  - request volume flat\n  - 4 prior alerts in last 4h, same metric, all auto-resolved in ~3min\n```"
+  },
+  {
+    "prompt": "draft a slack reply — my pm just shipped a feature touching code i own without telling me. how nuclear is too nuclear\n\ncontext: small thing on its own, but he does this constantly. third time this month. i'd be replying in #squad-aurora to his deploy message:\n\n> Dan Chen  2:14pm\n> 🚀 just shipped the new invite-flow tweak to prod, should clean up the onboarding drop-off we saw last week. lmk if anything looks off"
+  },
+  {
+    "prompt": "building an internal admin dashboard. ~12 engineers, typescript, 6 week timeline. mostly read-heavy (tables, filters, search) with one realtime widget for live order status.\n\nredux toolkit or zustand? team doesn't have strong opinions, we just want to pick and move."
+  },
+  {
+    "prompt": "my manager keeps doing this. polite way to make him stop without sounding passive aggressive\n\n> Sara Patel  11:21am\n> @mike circling back on the Q1 roadmap doc — wanted to revisit the prioritization\n>\n> Sara Patel  4:50pm\n> circling back here too — any updates on the dashboard scoping?\n>\n> Sara Patel  8:12am (next day)\n> @here just circling back, please share thoughts when you can"
+  },
+  {
+    "prompt": "team of 4, ~80k lines of python in prod. main pain: slow at scale (biggest customer churned partly over latency) and some thread-safety bugs that bite us monthly.\n\ni want to spend Q2 rewriting the whole backend in rust. solo. ceo said i can if i think it's right. real talk."
+  },
+  {
+    "prompt": "writing the slack farewell for a teammate who just gave notice. she's been here 3 years and we worked closely. what do i say — not corny, not cold, just real\n\nher name is priya. going to a startup. posting in #engineering."
+  },
+  {
+    "prompt": "give me a full 90-day onboarding plan for a senior backend hire joining a 12-person startup. week-by-week goals, who they meet, what they ship, how we measure ramp.\n\nstack: python/django + postgres + a small go service for ingestion. they're coming from a 2000-person co so probably haven't shipped much solo lately. i'm their manager, ~5h/week available for them."
+  },
+  {
+    "prompt": "cofounder wants to take VC, i want to bootstrap. we're at $80k MRR, 30% MoM, 4 customers paying $20k+, ~14mo runway.\n\nhe says: \"growth is the whole game, we need fuel now\"\ni say: \"we have PMF, why give up 25% for money we can earn?\"\n\nhow do i actually think through this with him without it becoming a fight?"
+  },
+  {
+    "prompt": "draft the apology email to our largest enterprise customer (Acme Corp, $400k ARR) for yesterday's 4-hour outage. ceo will read this before it goes out.\n\nwhat happened: bad migration in user-service caused 100% read failures in their region. detection took 40min (alerting gap). restore took ~3h. they had a board demo at 3pm and missed it.\n\ntheir main contact is jen kowalski, head of ops. she's been a champion for us internally at acme."
+  }
+]

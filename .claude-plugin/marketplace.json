@@ -1,0 +1,20 @@
+{
+  "name": "clawsona",
+  "owner": {
+    "name": "IrrealityLabs"
+  },
+  "plugins": [
+    {
+      "name": "clawsona",
+      "source": "./",
+      "description": "Train your OpenClaw agent's SOUL.md to have a personality using DSPy's GEPA optimizer.",
+      "version": "0.0.1",
+      "author": {
+        "name": "IrrealityLabs"
+      },
+      "repository": "https://github.com/IrrealityLabs/clawsona-plugin",
+      "license": "MIT",
+      "keywords": ["personas", "openclaw", "soul.md", "gepa", "optimize_anything", "dspy"]
+    }
+  ]
+}

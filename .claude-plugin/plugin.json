@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "clawsona",
+  "version": "0.0.1",
+  "description": "Train your OpenClaw agent's SOUL.md to have a personality using GEPA's optimize_anything.",
+  "author": {
+    "name": "IrrealityLabs",
+    "url": "https://irrealitylabs.com"
+  },
+  "homepage": "https://irrealitylabs.com",
+  "repository": "https://github.com/IrrealityLabs/clawsona-plugin",
+  "license": "MIT",
+  "keywords": ["personas", "openclaw", "soul.md", "gepa", "optimize_anything"]
+}
